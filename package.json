@@ -1,0 +1,18 @@
+{
+  "name": "clinical-xml-integration-pipeline",
+  "version": "1.0.0",
+  "description": "> This is a personal learning prototype demonstrating clinical XML ingestion,  NHS Number Modulus 11 validation, and idempotent TSQL storage. Built with  100% synthetic test data; not affiliated with any NHS Trust.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "fast-xml-parser": "^5.12.1",
+    "mssql": "^12.8.8"
+  }
+}
