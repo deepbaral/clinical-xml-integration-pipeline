@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<LabMessage>
+    <Header>
+        <MessageId>MSG-2026-0002</MessageId>
+        <SendingSiteCode>BHH</SendingSiteCode>
+        <Timestamp>2026-12-18T08:30:00Z</Timestamp>
+    </Header>
+    <Patient>
+        <NHSNumber>9434765870</NHSNumber>
+        <Name>John Smith</Name>
+    </Patient>
+    <Observation>
+        <TestName>Potassium</TestName>
+        <TestValue>4.30</TestValue>
+        <Unit>mmol/L</Unit>
+    </Observation>
+</LabMessage>

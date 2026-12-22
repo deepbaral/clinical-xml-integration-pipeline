@@ -1,0 +1,17 @@
+<?xml version = "1.0" encoding="UTF-8"?>
+<LabMessage>
+    <Header>
+        <MessageId>MSG-2026-0006</MessageId>
+        <SendingSiteCode>GHH</SendingSiteCode>
+        <Timestamp>2026-12-17T12:15:00Z</Timestamp>
+    </Header>
+    <Patient>
+        <NHSNumber>9534765919</NHSNumber>
+        <Name>Jane Doe</Name>
+    </Patient>
+    <Observation>
+        <TestName>Haemoglobin</Testname>
+        <TestValue>135.50</TestValue>
+        <Unit>g/L</Unit>
+    </Observation>
+</LabMessage>
